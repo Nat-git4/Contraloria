@@ -1,0 +1,648 @@
+a {
+  color: inherit;
+  text-decoration: inherit; /* no underline */
+}
+
+ol ol, ol ul, ul ol, ul ul {
+    margin-bottom: 0;
+}
+
+ol, ul {
+    overflow-wrap: break-word;
+}
+
+dl, ol, ul {
+    margin-top: 0;
+}
+
+
+/* body */
+
+body {
+  font-family: var(--font-family-1); /* 1: 'Montserrat', sans-serif | 2: 'Work Sans', sans-serif */
+  text-rendering: optimizeLegibility;
+}
+
+/* We need to set the widths used on floated items back to auto, and remove the bottom margin as when we have grid we have gaps. */
+.contenedor-body>* {
+  min-height: 100%;
+  width: auto;
+}
+
+.grid-contenedor-body {
+  min-height: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .grid-contenedor-body {
+    margin: 0 auto;
+  }
+}
+
+
+/* -> body */
+
+
+/* franja-migas */
+
+.franja-migas {
+  width: 100%;
+  font-family: var(--font-family-2); /* 1: 'Montserrat', sans-serif | 2: 'Work Sans', sans-serif */
+  background-color: var(--colorBackgroundFranjaMigas);
+  /* border-top: var(--colorBordeFranjaAJ) solid 3px; */
+}
+
+.contenedor-franja-migas {
+  height: 61px; /* Igual a height en contenedor-miga y contenedor-miga-inicio */
+}
+
+.grid-contenedor-franja-migas {
+  height: 100%;
+}
+
+.left-panel-migas {
+  display: none;
+}
+
+.contenido-migas {
+  height: 100%;
+  background-color: var(--colorBackgroundContenidoMigas);
+  margin: 0 var(--margenHorizontalFranjaSmall) 0 var(--margenHorizontalFranjaSmall);
+}
+
+@media screen and (min-width: 768px) {
+  .contenido-migas {
+    margin: 0 var(--margenHorizontalFranjaNormal) 0 var(--margenHorizontalFranjaNormal);
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .contenido-migas {
+    margin: 0;
+  }
+}
+
+.right-panel-migas {
+  display: none;
+}
+
+.icono-menu-contextual-migas {
+  height: 100%;
+}
+
+@media screen and (min-width: 1440px) {
+  .icono-menu-contextual-migas {
+    margin-left: 0;
+  }
+}
+
+.contenedor-icono-menu-contextual-migas,
+.contenedor-icono-menu-contextual-migas-auxiliar {
+  height: 100%;
+}
+
+.contenedor-icono-menu-contextual-migas {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-icono-menu-contextual-migas {
+    display: block;
+  }
+}
+
+.contenedor-icono-menu-contextual-migas-auxiliar {
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-icono-menu-contextual-migas-auxiliar {
+    display: none;
+  }
+}
+
+.grid-contenedor-icono-menu-contextual-migas,
+.grid-contenedor-icono-menu-contextual-migas-auxiliar {
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+
+.contenedor-migas {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.contenedor-miga-inicioo {
+  display: flex;
+  align-items: center;
+}
+
+.contenedor-migas,
+.contenedor-migas-auxiliar {
+  display: flex;
+  font-size: var(--letra14);
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.miga,
+.indicador-miga {
+  color: var(--colorTextoMiga);
+}
+
+.miga-activa a {
+  display: inline-flex;
+  color: var(--colorTextoMigaActiva);
+  align-items: center;
+}
+
+.miga-activa a:visited {
+  color: var(--colorTextoMigaActivaVisited);
+}
+
+.miga-activa a:hover {
+  color: var(--colorTextoMigaActivaHover);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.contenedor-miga-inicio,
+.contenedor-miga,
+.indicador-miga {
+  display: flex;
+  height: 61px; /* Igual a height en contenedor-franja-migas */
+  width: auto;
+  align-items: center;
+  text-align: left;
+}
+
+/* .indicador-miga {
+  display: none; 
+} */
+
+.contenedor-miga-inicio a::after, /* https://stackoverflow.com/questions/49327087/how-to-put-an-image-after-some-text-using-css */
+.contenedor-miga a::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 14px;
+  height: 14px;
+  background: url('../images/noun-chevron-right-1746093-ADADAD.svg') 0 0 no-repeat;
+  background-size: contain;
+  margin: 3px 10px 0 10px;
+}
+
+.contenedor-miga-inicio img {
+  display: none; /* Se oculta el ícono home en CREG */
+  width: 15px;
+  height: 15px;
+}
+
+.contenedor-miga-inicio-style {
+  display: none; /* Se oculta el ícono home en CREG */
+  color: var(--colorTextoMigaInicioIcono);
+  font-size: var(--letra16);
+}
+
+.contenedor-miga img {
+  width: 15px;
+  height: 15px;
+}
+
+.texto-miga-inicio {
+  /* letter-spacing: 1px; */
+  margin-left: 10px;
+  /* color: var(--colorGrisTextos); */
+  font-family: 'Montserrat', sans-serif;
+}
+
+#texto-miga-inicio {
+  padding: 0px 0px 0px 0px;
+}
+
+/* -> franja-migas */
+
+
+/* opcion-seleccionada */
+
+.opcion-seleccionada {
+  height: auto;
+  width: 100%;
+  background-color: var(--colorBackgroundOpcionSeleccionada);
+}
+
+.left-panel-opcion-seleccionada {
+  display: none;
+}
+
+.right-panel-opcion-seleccionada {
+  display: none;
+}
+
+.contenedor-titulo-opcion-seleccionada-y-descripcion {
+  margin: 20px 20px 20px 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-titulo-opcion-seleccionada-y-descripcion {
+    margin: 20px 30px 20px 30px;
+  }
+}
+
+@media screen and (min-width: 1200px) { /* 1140px + 30px x 2 */
+  .contenedor-titulo-opcion-seleccionada-y-descripcion {
+    margin: 25px 0 25px 0;
+  }
+}
+
+.grid-contenedor-titulo-opcion-seleccionada-y-descripcion {
+  align-items: center;
+}
+
+
+.icono-opcion-seleccionada {
+  display: flex;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--colorBackgroundIconoOpcionSeleccionada);
+  justify-self: left;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .icono-opcion-seleccionada {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+.icono-opcion-seleccionada img {
+  width: 40px;
+  height: 40px;
+}
+
+@media screen and (min-width: 768px) {
+  .icono-opcion-seleccionada img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+.icono-opcion-seleccionada-style {
+  color: var(--colorTextoIconoOpcionSeleccionada);
+  font-size: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .icono-opcion-seleccionada-style {
+    font-size: 40px;
+  }
+}
+
+.titulo-opcion-seleccionada {
+  display: flex;
+  color: var(--colorTextoTituloOpcionSeleccionada);
+  font-size: var(--letraTituloH1Small);
+  font-weight: 600;
+  justify-content: left;
+  text-align: left;
+}
+
+@media screen and (min-width: 576px) {
+  .titulo-opcion-seleccionada {
+    width: 90%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .titulo-opcion-seleccionada {
+    font-size: var(--letraTituloH1Normal);
+  }
+}
+
+h1.titulo-opcion-seleccionada {
+  margin: 0;
+}
+
+.descripcion-opcion-seleccionada {
+  display: block;
+  font-weight: 400;
+}
+
+@media screen and (min-width: 576px) {
+  .descripcion-opcion-seleccionada {
+    width: 80%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  /* .descripcion-opcion-seleccionada {
+  } */
+}
+
+@media screen and (min-width: 992px) {
+  /* .descripcion-opcion-seleccionada {
+  } */
+}
+
+
+.descripcion-opcion-seleccionada p {
+  color: var(--colorTextoDescripcionOpcionSeleccionada);
+  font-size: var(--letraDescripcionOpcionSeleccionadaSmall);
+  font-weight: 400;
+  line-height: var(--letraLineHeightDescripcionOpcionSeleccionadaSmall);
+}
+
+@media screen and (min-width: 768px) {
+  .descripcion-opcion-seleccionada p {
+    font-size: var(--letraDescripcionOpcionSeleccionadaNormal);
+    line-height: var(--letraLineHeightDescripcionOpcionSeleccionadaNormal);
+  }
+}
+
+.descripcion-opcion-seleccionada p {
+  margin: 0;
+}
+
+/* -> opcion-seleccionada */
+
+
+/* contenedor-contenido */
+
+.contenido {
+  height: auto;
+}
+
+.contenedor-contenido {
+  height: auto;
+}
+
+.grid-contenedor-contenido {
+  height: auto;
+}
+
+/* -> contenedor-contenido */
+
+
+/* franja-AJ */
+
+.franja-AJ {
+  background-color: var(--colorBackgroundFranjaAJ);
+  border-top: 0 solid var(--colorBordeFranjaAJ);
+  width: 100%;              /* siempre ancho completo */
+  max-width: 100vw;         /* nunca más que el ancho de la pantalla */
+  overflow-x: hidden;       /* por si algo se sale accidentalmente */
+  border-top: 0 solid var(--colorBordeFranjaAJ);  /* Típico: 1px */
+}
+
+.contenedor-franja-AJ {
+  height: 100%;
+}
+
+.grid-contenedor-franja-AJ {
+  height: 100%;
+}
+
+.left-panel-franja-AJ {
+  display: none;
+}
+
+.contenido-franja-AJ {
+  height: 100%;
+}
+
+.right-panel-franja-AJ {
+  display: none;
+}
+
+.data-obra {
+  height: 100%;
+}
+
+.contenedor-data-obra {
+  height: 100%;
+  margin: 0 var(--margenHorizontalFranjaSmall) 0 var(--margenHorizontalFranjaSmall);
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-data-obra {
+    margin: 0 var(--margenHorizontalFranjaNormal) 0 var(--margenHorizontalFranjaNormal);
+  }
+}
+
+@media screen and (min-width: 1200px) { /* 1140px + 30px * 2 */
+  .contenedor-data-obra {
+    margin: 0;
+  }
+}
+
+.logo-aj-visible {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (min-width: 992px) {
+  .logo-aj-visible {
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+    padding-top: 20px; /* Hasta 20221017 40px */
+  }
+}
+
+.logo-aj-visible img {
+  width: 100px;
+}
+
+@media screen and (min-width: 768px) {
+  .logo-aj-visible img {
+    width: 120px;
+    margin-left: -10px;
+  }
+}
+
+.nombre-obra {
+  height: 100%;
+  color: var(--colorTextoTitulosFranjaAJ);
+  font-size: var(--letra14);
+  font-weight: 500;
+  line-height: 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 992px) {
+  .nombre-obra {
+    font-size: var(--letra16);
+    line-height: 20px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+.isbn {
+  display: flex;
+  height: 100%;
+  color: var(--colorTextoFranjaAJ);
+  font-size: var(--letra14);
+  line-height: 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 992px) {
+  .isbn {
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+.actualizacion {
+  display: flex;
+  height: 100%;
+  color: var(--colorTextoFranjaAJ);
+  font-size: var(--letra14);
+  line-height: 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 992px) {
+  .actualizacion {
+    align-items: flex-start;
+    justify-content: flex-end;
+    text-align: right;
+  }
+}
+
+.control-versiones {
+  display: flex;
+  height: 100%;
+  font-size: var(--letra14);
+  font-weight: 500;
+  line-height: 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 992px) {
+  .control-versiones {
+    align-items: flex-start;
+    justify-content: flex-end;
+    text-align: right;
+  }
+}
+
+.control-versiones a {
+  color: var(--colorTextoEnlacesFranjaAJ);
+  text-decoration: underline;
+}
+
+.control-versiones a:hover {
+  color: var(--colorTextoEnlacesFranjaAJHover);
+}
+
+.creditos {
+  display: flex;
+  height: 100%;
+  font-size: var(--letra14);
+  font-weight: 500;
+  line-height: 22px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+@media screen and (min-width: 992px) {
+  .creditos {
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+.creditos a {
+  color: var(--colorTextoEnlacesFranjaAJ);
+  text-decoration: underline;
+}
+
+.creditos a:hover {
+  color: var(--colorTextoEnlacesFranjaAJHover);
+}
+
+.entidad {
+  display: flex;
+  height: 100%;
+  color: var(--colorTextoFranjaAJ);
+  font-size: var(--letra14);
+  line-height: 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 40px;
+}
+
+@media screen and (min-width: 992px) {
+  .entidad {
+    align-items: flex-start;
+    justify-content: flex-end;
+    text-align: right;
+    padding: 0 0 40px 0;
+  }
+}
+
+/* -> franja-AJ */
+
+
+/* Classes especiales */
+
+.derogado {
+  background-color: var(--color--red-3);
+  color: var(--colorBlanco);
+  padding: 0 10px 0 10px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.inconstitucional {
+  background-color: var(--color--red-3);
+  color: var(--colorBlanco);
+  padding: 0 10px 0 10px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.anulado {
+  background-color: var(--color--red-3);
+  color: var(--colorBlanco);
+  padding: 0 10px 0 10px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.suspendido {
+  background-color: var(--colorNaranja);
+  color: var(--colorBlanco);
+  padding: 0 10px 0 10px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+/* -> Classes especiales */
+
+
+.resaltado {
+  background-color: var(--colorFondoResaltadoAmarillo);
+  padding: 10px 0 10px 0;
+}

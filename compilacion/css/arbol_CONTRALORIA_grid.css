@@ -1,0 +1,101 @@
+/* grid-contenedor-contenido */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-contenido {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: /* "go-back" */ /* No usado en DP */
+                         "opcion-seleccionada"
+                         "franja-migas"
+                         "navegacion-nuevas-opciones";
+  }
+
+  .go-back { /* No usado en DP */
+    grid-area: go-back;
+  }
+
+  .opcion-seleccionada {
+    grid-area: opcion-seleccionada;
+  }
+
+  .navegacion-nuevas-opciones {
+    grid-area: navegacion-nuevas-opciones;
+  }
+
+  .franja-migas {
+    grid-area: franja-migas;
+  }
+}
+
+/* -> grid-contenedor-contenido */
+
+
+/* grid-contenedor-navegacion-nuevas-opciones */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-navegacion-nuevas-opciones {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 20px;
+    grid-auto-flow: row;
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-navegacion-nuevas-opciones {
+      grid-gap: 30px;
+    }
+  }
+
+  @media screen and (min-width: 1200px) { /* 1140px + 30px x 2 */
+    .grid-contenedor-navegacion-nuevas-opciones {
+      grid-template-columns: 1140px;
+    }
+  }
+
+}
+
+/* -> grid-contenedor-navegacion-nuevas-opciones */
+
+
+/* grid-contenedor-opcion-nueva */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-nueva {
+    display: grid;
+    grid-column-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-nueva titulo-opcion-nueva ver-mas-opcion-nueva"
+                          "descripcion-documento descripcion-documento descripcion-documento";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-nueva {
+      grid-column-gap: 20px;
+      grid-template-columns: 90px auto 178px; /* 138px + 40px */
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-nueva {
+      grid-template-columns: 90px auto 198px; /* 158px + 40px */
+    }
+  }
+
+  .imagen-opcion-nueva {
+    grid-area: imagen-opcion-nueva;
+  }
+
+  .titulo-opcion-nueva {
+    grid-area: titulo-opcion-nueva;
+  }
+
+  .ver-mas-opcion-nueva {
+    grid-area: ver-mas-opcion-nueva;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-nueva */

@@ -1,0 +1,122 @@
+/* grid-contenedor-panel-lista-entidades */
+
+  @supports (display: grid) {
+
+    .grid-contenedor-panel-lista-entidades,
+    .grid-contenedor-panel-lista-opciones-nivel-01,
+    .grid-contenedor-panel-lista-opciones-nivel-02,
+    .grid-contenedor-panel-lista-opciones-nivel-03 {
+      display: grid;
+      grid-template-columns: auto;
+      grid-auto-flow: row;
+      grid-gap: 10px;
+    }
+
+    @media screen and (min-width: 992px) {
+
+      .grid-contenedor-panel-lista-entidades,
+      .grid-contenedor-panel-lista-opciones-nivel-01,
+      .grid-contenedor-panel-lista-opciones-nivel-02,
+      .grid-contenedor-panel-lista-opciones-nivel-03 {
+        grid-gap: 20px;
+      }
+    }
+
+  }
+/* -> grid-contenedor-panel-lista-entidades */
+
+
+/* grid-contenedor-opcion-entidad */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-entidad {
+    display: grid;
+    grid-gap: 13px;
+    grid-template-columns: 62px auto 137px;
+    grid-template-areas: "imagen-opcion-entidad id-entidad ver-mas-opcion-entidad";
+  }
+
+  .grid-contenedor-opcion-nivel-01 {
+    display: grid;
+    grid-gap: 13px;
+    grid-template-columns: 62px auto 137px;
+    grid-template-areas: "imagen-opcion-nivel-01 id-opcion-nivel-01 ver-mas-opcion-nivel-01";
+  }
+
+  .grid-contenedor-opcion-nivel-02 {
+    display: grid;
+    grid-gap: 13px;
+    grid-template-columns: 62px auto 137px;
+    grid-template-areas: "imagen-opcion-nivel-02 id-opcion-nivel-02 ver-mas-opcion-nivel-02";
+  }
+
+  .grid-contenedor-opcion-nivel-03 {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 62px auto 56px;
+    grid-template-areas: "imagen-opcion-nivel-03 id-opcion-nivel-03 ver-mas-opcion-nivel-03";
+  }
+
+  @media screen and (min-width: 768px) {
+
+    .grid-contenedor-opcion-entidad,
+    .grid-contenedor-opcion-nivel-01,
+    .grid-contenedor-opcion-nivel-02,
+    .grid-contenedor-opcion-nivel-03 {
+      grid-gap: 13px;
+      grid-template-columns: 62px auto 137px;
+    }
+  }
+
+  .imagen-opcion-entidad {
+    grid-area: imagen-opcion-entidad;
+  }
+
+  .imagen-opcion-nivel-01 {
+    grid-area: imagen-opcion-nivel-01;
+  }
+
+  .imagen-opcion-nivel-02 {
+    grid-area: imagen-opcion-nivel-02;
+  }
+
+  .imagen-opcion-nivel-03 {
+    grid-area: imagen-opcion-nivel-03;
+  }
+
+  .id-entidad {
+    grid-area: id-entidad;
+  }
+
+  .id-opcion-nivel-01 {
+    grid-area: id-opcion-nivel-01;
+  }
+
+  .id-opcion-nivel-02 {
+    grid-area: id-opcion-nivel-02;
+  }
+
+  .id-opcion-nivel-03 {
+    grid-area: id-opcion-nivel-03;
+  }
+
+  .ver-mas-opcion-entidad {
+    grid-area: ver-mas-opcion-entidad;
+  }
+
+  .ver-mas-opcion-nivel-01 {
+    grid-area: ver-mas-opcion-nivel-01;
+  }
+
+  .ver-mas-opcion-nivel-02 {
+    grid-area: ver-mas-opcion-nivel-02;
+  }
+
+  .ver-mas-opcion-nivel-03 {
+    grid-area: ver-mas-opcion-nivel-03;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-entidad */

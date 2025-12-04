@@ -1,0 +1,165 @@
+/* grid-contenedor-opcion-nueva */ /* Reemplaza la class de arbol_DP_grid.css */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-nueva {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-nueva id-materia ver-mas-opcion-nueva";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-nueva {
+      grid-gap: 20px;
+      grid-template-columns: 90px auto 178px;
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-nueva {
+      grid-template-columns: 90px auto 198px;
+    }
+  }
+
+  .imagen-opcion-nueva {
+    grid-area: imagen-opcion-nueva;
+  }
+
+  .id-materia {
+    grid-area: id-materia;
+  }
+
+  .ver-mas-opcion-nueva {
+    grid-area: ver-mas-opcion-nueva;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-nueva */
+
+
+/* grid-contenedor-panel-lista-tipos-documentos */
+
+  @supports (display: grid) {
+
+    .grid-contenedor-panel-lista-tipos-documentos {
+      display: grid;
+      grid-template-columns: auto;
+      grid-auto-flow: row;
+      grid-gap: 10px;
+    }
+
+    @media screen and (min-width: 992px) {
+
+      .grid-contenedor-panel-lista-tipos-documentos {
+        grid-gap: 20px;
+      }
+    }
+
+  }
+/* -> grid-contenedor-panel-lista-tipos-documentos */
+
+
+/* grid-contenedor-opcion-entidad */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-tipo-documento {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-tipo-documento id-tipo-documento ver-mas-opcion-tipo-documento";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-tipo-documento {
+      grid-gap: 20px;
+      grid-template-columns: 90px auto 178px;
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-tipo-documento {
+      grid-template-columns: 90px auto 198px;
+    }
+  }
+
+  .imagen-opcion-tipo-documento {
+    grid-area: imagen-opcion-tipo-documento;
+  }
+
+  .id-tipo-documento {
+    grid-area: id-tipo-documento;
+  }
+
+  .ver-mas-opcion-tipo-documento {
+    grid-area: ver-mas-opcion-tipo-documento;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-tipo-documento */
+
+
+
+/* grid-contenedor-panel-lista-entidades */
+
+  @supports (display: grid) {
+
+    .grid-contenedor-panel-lista-entidades {
+      display: grid;
+      grid-template-columns: auto;
+      grid-auto-flow: row;
+      grid-gap: 10px;
+    }
+
+    @media screen and (min-width: 768px) {
+      .grid-contenedor-panel-lista-entidades {
+        grid-gap: 20px;
+      }
+    }
+
+  }
+/* -> grid-contenedor-panel-lista-entidades */
+
+
+/* grid-contenedor-opcion-entidad */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-entidad {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-entidad id-entidad ver-mas-opcion-entidad";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-entidad {
+      grid-gap: 20px;
+      grid-template-columns: 90px auto 178px;
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-entidad {
+      grid-template-columns: 90px auto 198px;
+    }
+  }
+
+  .imagen-opcion-entidad {
+    grid-area: imagen-opcion-entidad;
+  }
+
+  .id-entidad {
+    grid-area: id-entidad;
+  }
+
+  .ver-mas-opcion-entidad {
+    grid-area: ver-mas-opcion-entidad;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-entidad */

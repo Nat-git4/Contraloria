@@ -1,0 +1,201 @@
+.contenedor-opcion-nueva { /* Debe estar en auto, porque si está en 100% se ve excesivamente alto cuando se abre el panel-lista-entidades */
+  height: auto;
+}
+
+.id-tipo-documento {
+  display: flex;
+  color: var(--colorTextoIdTipoDocumento);
+  font-size: var(--letraOpcionNuevaSmallest);
+  line-height: var(--letraLineHeightOpcionNuevaSmallest);
+  font-weight: var(--enfasisOpciones);
+  align-items: center;
+  margin: 20px 0 20px 0; /* Debe mantenerse para los casos en que el título es muy extenso y se requiere margen superior e inferior */
+}
+
+@media screen and (min-width: 450px) {
+  .id-tipo-documento {
+    font-size: var(--letraOpcionNuevaSmall);
+    line-height: var(--letraLineHeightOpcionNuevaSmall);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .id-tipo-documento {
+    font-size: var(--letraOpcionNuevaNormal);
+    line-height: var(--letraLineHeightOpcionNuevaNormal);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-nueva-style {
+    margin-right: var(--margenRightMaterialIconAbrir);
+  }
+}
+
+.panel-lista-entidades {
+  display: none;
+  margin: 0 20px 20px 20px;
+}
+
+
+@media screen and (min-width: 768px) {
+  .panel-lista-entidades {
+    margin: 0 30px 30px 30px;
+  }
+}
+
+
+.opcion-entidad {
+  height: auto;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.contenedor-opcion-entidad {
+  height: 100%;
+  width: 100%;
+  border: 1px solid var(--colorBordeOpcionEntidad);
+  border-radius: var(--borderRadiusBotones);
+  background-color: var(--colorBackgroundOpcionEntidad);
+  transition: .3s background-color ease,.3s transform ease;
+}
+
+.contenedor-opcion-entidad:hover {
+  background-color: var(--colorBackgroundOpcionEntidadHover);
+}
+
+.grid-contenedor-opcion-entidad {
+  height: 100%;
+  align-content: center;
+}
+
+.imagen-opcion-entidad {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  border: var(--imageOpcionBorderWidth) solid var(--colorBordeImagenOpcion);
+  border-radius: 50%;
+  justify-self: left;
+  align-items: center;
+  justify-content: center;
+  margin: var(--margenVerticalImagenOpcionSmall) 0 var(--margenVerticalImagenOpcionSmall) 40px;
+  background-color: var(--colorBackgroundImagenOpcionEntidad);
+}
+
+@media screen and (min-width: 768px) {
+  .imagen-opcion-entidad {
+    margin: var(--margenVerticalImagenOpcionNormal) 0 var(--margenVerticalImagenOpcionNormal) 40px;
+  }
+}
+
+.imagen-opcion-entidad img { /* No se usa en DP, pues se trabajo con material-symbols */
+  width: 30px;
+  border-radius: 4px;
+}
+
+.imagen-opcion-entidad-style {
+  color: var(--colorImagenOpcion);
+  font-size: 30px;
+  transition: .3s color ease,.3s transform ease;
+}
+
+.id-entidad {
+  display: flex;
+  color: var(--colorTextoIdEntidad);
+  font-size: var(--letraOpcionNuevaSmall);
+  line-height: var(--letraLineHeightOpcionNuevaSmall);
+  font-weight: var(--enfasisOpciones);
+  align-items: center;
+  margin: 20px 0 20px 0; /* Debe mantenerse para los casos en que el título es muy extenso y se require margen superior e inferior */
+  text-decoration: none;
+}
+
+@media screen and (min-width: 768px) {
+  .id-entidad {
+    font-size: var(--letraOpcionNuevaNormal);
+    line-height: var(--letraLineHeightOpcionNuevaNormal);
+  }
+}
+
+
+.ver-mas-opcion-entidad {
+  width: var(--botonVerMasRoundWidthSmall);
+  height: var(--botonVerMasRoundHeightSmall);
+  background-color: var(--colorBackgroundBotonVerMas);
+  align-self: center;
+  border: var(--botonVerMasBorderWidth) solid var(--colorBordeBotonVerMas);
+  border-radius: var(--borderRadiusBotonVerMasSmall);
+  box-shadow: 0 0.1rem 1rem var(--colorGrisSombra); /* Especial para MEN */
+  font-family: var(--fontFamilyBotonVerMas); 
+  transition: .3s background-color ease,.3s transform ease;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 576px) {
+  .ver-mas-opcion-entidad {
+    width: var(--botonVerMasRoundWidthNormal);
+    height: var(--botonVerMasRoundHeightNormal);
+    border-radius: var(--borderRadiusBotonVerMasNormal);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .ver-mas-opcion-entidad {
+    width: 138px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .ver-mas-opcion-entidad {
+    width: 158px;
+  }
+}
+
+.contenedor-ver-mas-opcion-entidad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-entidad {
+    justify-content: flex-start;
+  }
+}
+
+.contenedor-ver-mas-opcion-entidad-style {
+  color: var(--colorImagenOpcion);
+  font-size: var(--fontSizeMaterialIconNormal);
+  text-align: end;
+  margin-right: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-entidad-style {
+    width: 25%;
+    margin-right: var(--margenRightMaterialIconConsultar);
+  }
+}
+
+.texto-ver-mas-opcion-entidad {
+  display: none;
+  color: var(--colorTextoBotonVerMas);
+  font-size: var(--letra12);
+  font-weight: 500;
+}
+
+@media screen and (min-width: 768px) {
+  .texto-ver-mas-opcion-entidad {
+    display: inline-flex;
+    width: 75%;
+    font-size: var(--letra14);
+    justify-content: flex-start;
+    padding-left: 25px;
+  }
+}
+
+#texto-ver-mas-opcion-entidad {
+  margin: 0;
+  padding: 0;
+}

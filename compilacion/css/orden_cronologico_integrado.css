@@ -1,0 +1,9 @@
+.panel-lista-documentos-integrado {
+  margin: 0 20px 20px 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .panel-lista-documentos-integrado {
+    margin: 0 30px 30px 30px;
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="10px" viewBox="0 0 16 10" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>Indice Blanco</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Recursos" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-HD" transform="translate(-865.000000, -120.000000)">
+            <g id="Indice-Blanco" transform="translate(863.000000, 115.000000)">
+                <polygon id="Bounds" points="0 0 20 0 20 20 0 20"></polygon>
+                <path d="M2.5,10.8333333 L4.16666667,10.8333333 L4.16666667,9.16666667 L2.5,9.16666667 L2.5,10.8333333 L2.5,10.8333333 Z M2.5,14.1666667 L4.16666667,14.1666667 L4.16666667,12.5 L2.5,12.5 L2.5,14.1666667 L2.5,14.1666667 Z M2.5,7.5 L4.16666667,7.5 L4.16666667,5.83333333 L2.5,5.83333333 L2.5,7.5 L2.5,7.5 Z M5.83333333,10.8333333 L17.5,10.8333333 L17.5,9.16666667 L5.83333333,9.16666667 L5.83333333,10.8333333 L5.83333333,10.8333333 Z M5.83333333,14.1666667 L17.5,14.1666667 L17.5,12.5 L5.83333333,12.5 L5.83333333,14.1666667 L5.83333333,14.1666667 Z M5.83333333,5.83333333 L5.83333333,7.5 L17.5,7.5 L17.5,5.83333333 L5.83333333,5.83333333 L5.83333333,5.83333333 Z" id="Icon" fill="#FFFFFF"></path>
+            </g>
+        </g>
+    </g>
+</svg>

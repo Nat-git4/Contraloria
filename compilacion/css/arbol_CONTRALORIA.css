@@ -1,0 +1,303 @@
+/* Cambio márgenes izquierdo y derecho de 20px a 30px en 768px */
+
+.grid-contenedor-contenido {
+  justify-content: center; /* Ver: https://css-tricks.com/snippets/css/complete-guide-grid/ */
+                           /* Sometimes the total size of your grid might be less than the size of its grid container. */
+  justify-items: center; /* Aligns grid items along the inline (row) axis. */
+}
+
+.go-back {
+  display: none; /* flex */ /* No usado en DP */
+  height: 60px;
+  width: 96%;
+  background-color: var(--colorBackgroundFranjaMigas);
+  box-shadow: 0 1px 1px 0 rgba(0,0,0,0.07);
+  align-items: center;
+  margin-top: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .go-back {
+    height: 36px;
+    background-color: var(--colorBackgroundFranjaGoBack);
+    margin-top: 30px;
+  }
+}
+
+.boton-go-back {
+  height: 36px;
+  width: auto;
+  background-color: var(--colorBackgroundBotonGoBack);
+  border: 1px solid var(--colorBordeBotonGoBackAlterno);
+  border-radius: 4px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .boton-go-back {
+    border-top: 1px solid var(--colorBordeBotonGoBack);
+    border-left: 1px solid var(--colorBordeBotonGoBack);
+    border-right: 1px solid var(--colorBordeBotonGoBack);
+    border-bottom: 0;
+    border-radius: 4px 4px 0 0;
+    margin-left: 32px;
+  }
+}
+
+.boton-go-back img {
+  width: 10px;
+  height: 10px;
+}
+
+.contenedor-boton-go-back {
+  display: flex;
+  height: 36px;
+  width: 100%; /* can be in percentage also */
+  line-height: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px 0 10px;
+}
+
+.texto-boton-go-back {
+  color: var(--colorTextoBotonGoBack);
+  font-size: var(--letra14);
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-left: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .texto-boton-go-back {
+    font-size: var(--letra14);
+  }
+}
+
+#texto-boton-go-back {
+  width: auto;
+  margin: 0px;
+  padding: 0px 0px 0px 0px;
+}
+
+
+.navegacion-nuevas-opciones {
+  width: 100%;
+  background-color: var(--colorBackgroundNavegacionNuevasOpciones);
+}
+
+.contenedor-navegacion-nuevas-opciones {
+  margin: 30px 20px 15px 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-navegacion-nuevas-opciones {
+    margin: 40px 30px 100px 30px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .contenedor-navegacion-nuevas-opciones {
+    margin: 40px 0 100px 0;
+  }
+}
+
+.grid-contenedor-navegacion-nuevas-opciones {
+  justify-content: center;
+}
+
+.opcion-nueva {
+  height: auto;
+  width: 100%;
+  /* Los siguientes estilos antes estaban en la class .contenedor-opcion-nueva */
+  /* Se pasaron para lograr que el panel que se abre y cierra aparezca dentro  */
+  /* del botón, según el mismo estilo de las guías                             */
+  background-color: var(--colorBackgroundOpcionNueva);
+  border: 1px solid var(--colorBordeOpcionNueva);
+  border-radius: var(--borderRadiusBotones);
+  transition: .3s background-color ease,.3s transform ease;
+  cursor: pointer;
+}
+
+.opcion-nueva:hover {
+  background-color: var(--colorBackgroundOpcionNuevaHover);
+}
+
+.contenedor-opcion-nueva {
+  height: auto;
+  width: 100%;
+}
+
+.grid-contenedor-opcion-nueva {
+  height: 100%;
+  align-content: center;
+}
+
+
+.imagen-opcion-nueva {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  border: var(--imageOpcionBorderWidth) solid var(--colorBordeImagenOpcion);
+  border-radius: 50%;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  margin: var(--margenVerticalImagenOpcionSmall) 0 var(--margenVerticalImagenOpcionSmall) 40px;
+  background-color: var(--colorBackgroundImagenOpcionNueva);
+}
+
+@media screen and (min-width: 768px) {
+  .imagen-opcion-nueva {
+    margin: var(--margenVerticalImagenOpcionNormal) 0 var(--margenVerticalImagenOpcionNormal) 40px;
+  }
+}
+
+.imagen-opcion-nueva img { /* No se usa en DP, pues se trabajo con material-symbols */
+  width: 35px;
+  border-radius: 4px;
+}
+
+.imagen-opcion-nueva-style {
+  color: var(--colorImagenOpcion);
+  font-size: 30px;
+  transition: .3s color ease,.3s transform ease;
+}
+
+
+.titulo-opcion-nueva {
+  display: flex;
+  width: 100%;
+  color: var(--colorTextoTituloOpcionNueva);
+  font-size: var(--letraOpcionNuevaSmallest);
+  line-height: var(--letraLineHeightOpcionNuevaSmallest);
+  font-weight: 500;
+  align-items: center;
+  margin: 20px 0 20px 0; /* Debe mantenerse para los casos en que el título es muy extenso y se requiere margen superior e inferior */
+}
+
+@media screen and (min-width: 450px) {
+  .titulo-opcion-nueva {
+    font-size: var(--letraOpcionNuevaSmall);
+    line-height: var(--letraLineHeightOpcionNuevaSmall);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .titulo-opcion-nueva {
+    font-size: var(--letraOpcionNuevaNormal);
+    line-height: var(--letraLineHeightOpcionNuevaNormal);
+  }
+}
+
+.titulo-opcion-nueva p {
+  margin: auto;
+}
+
+
+.ver-mas-opcion-nueva {
+  width: var(--botonVerMasRoundWidthSmall);
+  height: var(--botonVerMasRoundHeightSmall);
+  background-color: var(--colorBackgroundBotonVerMas);
+  align-self: center;
+  border: var(--botonVerMasBorderWidth) solid var(--colorBordeBotonVerMas);
+  border-radius: var(--borderRadiusBotonVerMasSmall);
+  /* box-shadow: 0 0.1rem 1rem var(--colorGrisSombra); */ /* Especial para MEN */
+  font-family: var(--fontFamilyBotonVerMas); 
+  transition: .3s all ease,.3s transform ease;
+  cursor: pointer;
+  position: relative;
+  /* top: 24px; */
+  left: 18px;
+  align-self: end;
+  margin: 10% 0 12%;
+}
+
+@media screen and (min-width: 576px) {
+  .ver-mas-opcion-nueva {
+    width: var(--botonVerMasRoundWidthNormal);
+    height: var(--botonVerMasRoundHeightNormal);
+    border-radius: var(--borderRadiusBotonVerMasNormal);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .ver-mas-opcion-nueva {
+    width: 138px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .ver-mas-opcion-nueva {
+    width: 158px;
+  }
+}
+
+.ver-mas-opcion-nueva:focus-visible,
+.ver-mas-opcion-nueva:focus {
+  background-color: var(--colorBackgroundBotonVerMasFocus);
+  border: var(--botonVerMasBorderWidth) solid var(--colorBordeBotonVerMasFocus);
+  outline: max(0.125rem, 0.15em) solid var(--color--black);
+  outline-offset: max(0.125rem, 0.15em);
+}
+
+.ver-mas-opcion-nueva:active {
+  outline-style: solid;
+  outline-offset: 1px;
+  outline-color: var(--colorBordeBotonVerMasActive);
+  background-color: var(--colorBackgroundBotonVerMasActive);
+  border: var(--botonVerMasBorderWidth) solid var(--colorBordeBotonVerMasActive);
+}
+
+.contenedor-ver-mas-opcion-nueva {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-nueva {
+    justify-content: flex-start;
+  }
+}
+
+.contenedor-ver-mas-opcion-nueva-style {
+  color: var(--colorTextoBotonVerMas);
+  font-size: var(--fontSizeMaterialIconNormal); /* font-size se mantiene para las diferentes resoluciones de pantalla */
+  text-align: end;
+  margin-right: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-nueva-style {
+    width: 25%;
+    margin-right: var(--margenRightMaterialIconConsultar);
+  }
+}
+
+
+.texto-ver-mas-opcion-nueva {
+  display: none;
+  color: var(--colorTextoBotonVerMas);
+  font-size: var(--letra12);
+  font-weight: var(--enfasisTextoBotonVerMas);
+}
+
+@media screen and (min-width: 768px) {
+  .texto-ver-mas-opcion-nueva {
+    display: inline-flex;
+    width: 75%;
+    font-size: var(--letra14);
+    justify-content: flex-start;
+    padding-left: 25px;
+  }
+}
+
+.texto-ver-mas-opcion-nueva:hover {
+  text-decoration: none;
+}
+
+#texto-ver-mas-opcion-nueva { /* No se usa en DP */
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="17" width="86">
+  <g opacity="1">
+    <g opacity="1">
+      <path fill="rgb(236,29,36)" fill-opacity="1" opacity="1" fill-rule="evenodd" d="M4 8L4 4L6 4L6 8L10 8L10 10L6 10L6 14L4 14L4 10L0 10L0 8L4 8Z"/>
+    </g>
+    <g opacity="1">
+      <g opacity="1">
+        <text font-size="0" transform="translate(22, 0)">
+          <tspan font-size="14" font-family="Arial" font-weight="400" style="white-space: pre;text-transform: uppercase" fill="rgb(236,29,36)" x="0" y="13">Ver más</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

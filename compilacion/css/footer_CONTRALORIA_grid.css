@@ -1,0 +1,220 @@
+/* grid-contenedor-footer */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "franja-AJ"
+                         "franja-prefooter"
+                         "franja-amarilla-footer"
+                         "franja-gov-co-footer";
+  }
+
+  .franja-AJ {           
+    grid-area: franja-AJ; 
+  }                       
+
+  .franja-prefooter {
+    grid-area: franja-prefooter;
+  }
+
+  .franja-amarilla-footer {
+    grid-area: franja-amarilla-footer;
+  }
+
+  .franja-gov-co-footer {
+    grid-area: franja-gov-co-footer;
+  }
+
+}
+
+/* -> grid-contenedor-footer */
+
+/* grid-contenedor-franja-prefooter */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-franja-prefooter {
+    display: grid;
+    grid-template-columns: 0 100% 0;
+    grid-template-areas: "left-panel-franja-prefooter contenido-franja-prefooter right-panel-franja-prefooter";
+  }
+
+  @media screen and (min-width: 992px) { 
+    .grid-contenedor-franja-prefooter {
+      grid-template-columns: 0 100% 0;
+    }
+  }
+
+    @media screen and (min-width: 1200px) {
+      .grid-contenedor-franja-prefooter {
+        grid-template-columns: 0 100% 0;
+      }
+    }
+
+  .contenido-franja-prefooter {
+    grid-area: contenido-franja-prefooter;
+  }
+
+  .left-panel-franja-prefooter {
+    grid-area: left-panel-franja-prefooter;
+  }
+
+  .right-panel-franja-prefooter {
+    grid-area: right-panel-franja-prefooter;
+  }
+}
+
+/* -> grid-contenedor-franja-prefooter */
+
+/* grid-contenedor-prefooter */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-prefooter {
+    display: grid;
+    row-gap: 20px;
+    grid-template-columns: 1fr;
+    grid-template-areas: "contraloria-general"
+                         "centro-de-servicio"
+                         "recibo-de-correspondencia"
+                         "redes-sociales-prefooter"
+                         "menu-prefooter";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-prefooter {
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-areas:  "contraloria-general centro-de-servicio recibo-de-correspondencia redes-sociales-prefooter"
+                            "menu-prefooter menu-prefooter menu-prefooter menu-prefooter";
+      grid-row-gap: 68px;
+      grid-column-gap: 10px;
+    }
+  }
+
+  .contraloria-general {
+    grid-area: contraloria-general;
+  }
+
+  .centro-de-servicio {
+    grid-area: centro-de-servicio;
+  }
+
+  .recibo-de-correspondencia {
+    grid-area: recibo-de-correspondencia;
+  }
+
+  .redes-sociales-prefooter {
+    grid-area: redes-sociales-prefooter;
+  }
+
+  .menu-prefooter {
+    grid-area: menu-prefooter;
+  }
+}
+
+/* -> grid-contenedor-prefooter */
+
+/* grid-contenedor-menu-prefooter */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-menu-prefooter {
+    display: grid;
+    grid-template-columns: 1fr;
+      grid-template-areas: "logo-contraloria-footer"
+                           "copyright";
+   grid-row-gap: 18px;
+   grid-column-gap: 15px;
+  }
+
+  @media screen and (min-width: 576px) {
+    .grid-contenedor-menu-prefooter {
+      grid-template-columns: 1fr;
+      grid-template-areas: "logo-contraloria-footer"
+                           "copyright";
+    }
+  }
+
+  @media screen and (min-width: 1140px) {
+    .grid-contenedor-menu-prefooter {
+      grid-template-columns: 1fr 2fr;
+      grid-template-areas: "logo-contraloria-footer copyright";
+      grid-row-gap: 0;
+    }
+  }
+
+  .logo-contraloria-footer {
+    grid-area: logo-contraloria-footer;
+  }
+
+  .copyright {
+    grid-area: copyright;
+  }
+}
+
+/* -> grid-contenedor-menu-prefooter */
+
+/* grid-contenedor-franja-gov-co-footer */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-franja-gov-co-footer {
+    display: grid;
+    grid-template-columns: 0 12fr 0;
+    grid-template-areas: "left-panel-franja-gov-co-footer contenido-franja-gov-co-footer right-panel-franja-gov-co-footer";
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-franja-gov-co-footer {
+      grid-template-columns: 1fr 1140px 1fr;
+    }
+  }
+
+  .contenido-franja-gov-co-footer {
+    grid-area: contenido-franja-gov-co-footer;
+  }
+
+  .left-panel-franja-gov-co-footer {
+    grid-area: left-panel-franja-gov-co-footer;
+  }
+
+  .right-panel-franja-gov-co-footer {
+    grid-area: right-panel-franja-gov-co-footer;
+  }
+}
+
+/* -> grid-contenedor-franja-gov-co-footer */
+
+/* grid-contenedor-logo-gov-co-compuesto */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-logo-gov-co-compuesto {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.8fr 0.1fr;
+    grid-template-areas: "logos-footer-gov-co"
+                          "conoce-govco";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-logo-gov-co-compuesto {
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas: "logos-footer-gov-co conoce-govco";
+      grid-column-gap: 10px;
+    }
+  }
+
+  .logos-footer-gov-co {
+    grid-area: logos-footer-gov-co;
+  }
+
+  .conoce-govco {
+    grid-area: conoce-govco;
+  }
+
+}
+
+/* -> grid-contenedor-logo-gov-co-compuesto */

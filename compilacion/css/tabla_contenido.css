@@ -1,0 +1,324 @@
+.panel-lista-opciones-nivel-01,
+.panel-lista-opciones-nivel-02,
+.panel-lista-opciones-nivel-03,
+.panel-lista-opciones-nivel-04,
+.panel-lista-opciones-nivel-05,
+.panel-lista-opciones-nivel-06,
+.panel-lista-opciones-nivel-07,
+.panel-lista-opciones-nivel-08 {
+  display: none;
+  padding: 10px 0 0 10px;
+
+}
+
+.panel-lista-opciones-nivel-02,
+.panel-lista-opciones-nivel-03,
+.panel-lista-opciones-nivel-04,
+.panel-lista-opciones-nivel-05,
+.panel-lista-opciones-nivel-06,
+.panel-lista-opciones-nivel-07,
+.panel-lista-opciones-nivel-08 {
+  border-left: 1px dashed var(--bordeRojo);
+}
+
+@media screen and (min-width: 576px) {
+
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03,
+  .panel-lista-opciones-nivel-04,
+  .panel-lista-opciones-nivel-05,
+  .panel-lista-opciones-nivel-06,
+  .panel-lista-opciones-nivel-07,
+  .panel-lista-opciones-nivel-08 {
+    padding: 20px 0 0 20px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03,
+  .panel-lista-opciones-nivel-04,
+  .panel-lista-opciones-nivel-05,
+  .panel-lista-opciones-nivel-06,
+  .panel-lista-opciones-nivel-07,
+  .panel-lista-opciones-nivel-08
+   {
+    padding: 20px 0 0 30px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03,
+  .panel-lista-opciones-nivel-04,
+  .panel-lista-opciones-nivel-05,
+  .panel-lista-opciones-nivel-06,
+  .panel-lista-opciones-nivel-07,
+  .panel-lista-opciones-nivel-08 {
+    padding: 20px 0 0 50px;
+  }
+}
+
+.contenedor-panel-lista-opciones-nivel-01,
+.contenedor-panel-lista-opciones-nivel-02,
+.contenedor-panel-lista-opciones-nivel-03,
+.contenedor-panel-lista-opciones-nivel-04,
+.contenedor-panel-lista-opciones-nivel-05,
+.contenedor-panel-lista-opciones-nivel-06,
+.contenedor-panel-lista-opciones-nivel-07,
+.contenedor-panel-lista-opciones-nivel-08 {
+
+}
+
+.grid-contenedor-panel-lista-opciones-nivel-01,
+.grid-contenedor-panel-lista-opciones-nivel-02,
+.grid-contenedor-panel-lista-opciones-nivel-03,
+.grid-contenedor-panel-lista-opciones-nivel-04,
+.grid-contenedor-panel-lista-opciones-nivel-05,
+.grid-contenedor-panel-lista-opciones-nivel-06,
+.grid-contenedor-panel-lista-opciones-nivel-07,
+.grid-contenedor-panel-lista-opciones-nivel-08 {
+
+}
+
+.opcion-nivel-01 {
+  cursor: pointer;
+  height: auto;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 4px;
+}
+
+@media screen and (min-width: 768px) {
+
+  .opcion-nivel-01 {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+.opcion-nivel-02,
+.opcion-nivel-03,
+.opcion-nivel-04,
+.opcion-nivel-05,
+.opcion-nivel-06,
+.opcion-nivel-07,
+.opcion-nivel-08 {
+  cursor: pointer;
+  height: auto;
+  width: 100%;
+  padding: 0;
+  border-radius: 4px;
+}
+
+.contenedor-opcion-nivel-01,
+.contenedor-opcion-nivel-02,
+.contenedor-opcion-nivel-03,
+.contenedor-opcion-nivel-04,
+.contenedor-opcion-nivel-05,
+.contenedor-opcion-nivel-06,
+.contenedor-opcion-nivel-07,
+.contenedor-opcion-nivel-08 {
+  height: auto;
+  width: 100%;
+  border: 1px solid var(--bordeGris);
+  border-radius: 4px;
+  background-color: var(--colorBackgroundOpcionTablaContenido);
+}
+
+.contenedor-opcion-nivel-01:hover,
+.contenedor-opcion-nivel-02:hover,
+.contenedor-opcion-nivel-03:hover,
+.contenedor-opcion-nivel-04:hover,
+.contenedor-opcion-nivel-05:hover,
+.contenedor-opcion-nivel-06:hover,
+.contenedor-opcion-nivel-07:hover,
+.contenedor-opcion-nivel-08:hover {
+  border: 1px solid var(--bordeRojo);
+  border-left-width: 5px;
+  border-radius: 4px;
+}
+
+.grid-contenedor-opcion-nivel-01,
+.grid-contenedor-opcion-nivel-02,
+.grid-contenedor-opcion-nivel-03,
+.grid-contenedor-opcion-nivel-04,
+.grid-contenedor-opcion-nivel-05,
+.grid-contenedor-opcion-nivel-06,
+.grid-contenedor-opcion-nivel-07,
+.grid-contenedor-opcion-nivel-08 {
+  height: 100%;
+  align-content: center;
+  border-radius: 4px;
+}
+
+.imagen-opcion-nivel-01,
+.imagen-opcion-nivel-02,
+.imagen-opcion-nivel-03,
+.imagen-opcion-nivel-04,
+.imagen-opcion-nivel-05,
+.imagen-opcion-nivel-06,
+.imagen-opcion-nivel-07,
+.imagen-opcion-nivel-08 {
+  display: flex;
+  width: 21px;
+  height: 21px;
+  align-self: center;
+  align-content: center;
+  justify-content: center;
+  margin: 31px 0 31px 31px;
+  border: 1px solid var(--colorBordeBotonTablaContenido);
+  border-radius: 3px;
+}
+
+.imagen-opcion-nivel-01 img,
+.imagen-opcion-nivel-02 img,
+.imagen-opcion-nivel-03 img,
+.imagen-opcion-nivel-04 img,
+.imagen-opcion-nivel-05 img,
+.imagen-opcion-nivel-06 img,
+.imagen-opcion-nivel-07 img,
+.imagen-opcion-nivel-08 img {
+  width: 10px;
+}
+
+.titulo-opcion-nivel-01,
+.titulo-opcion-nivel-02,
+.titulo-opcion-nivel-03,
+.titulo-opcion-nivel-04,
+.titulo-opcion-nivel-05,
+.titulo-opcion-nivel-06,
+.titulo-opcion-nivel-07,
+.titulo-opcion-nivel-08 {
+  display: flex;
+  margin: 20px 0 20px 0;
+  align-items: center;
+  color: var(--colorTextoTituloOpcion);
+  font-size: var(--letra16);
+  font-weight: 600;
+}
+
+@media screen and (min-width: 768px) {
+
+  .titulo-opcion-nivel-01,
+  .titulo-opcion-nivel-02,
+  .titulo-opcion-nivel-03,
+  .titulo-opcion-nivel-04,
+  .titulo-opcion-nivel-05,
+  .titulo-opcion-nivel-06,
+  .titulo-opcion-nivel-07,
+  .titulo-opcion-nivel-08 {
+    font-size: var(--letra18);
+  }
+}
+
+.ver-mas-seccion-documento-nivel-01,
+.ver-mas-seccion-documento-nivel-02,
+.ver-mas-seccion-documento-nivel-03,
+.ver-mas-seccion-documento-nivel-04,
+.ver-mas-seccion-documento-nivel-05,
+.ver-mas-seccion-documento-nivel-06,
+.ver-mas-seccion-documento-nivel-07,
+.ver-mas-seccion-documento-nivel-08 {
+  height: 36px;
+  width: 36px;
+  border: 1px solid var(--colorBordeBotonVerMas);
+  border-radius: 4px;
+  background-color: var(--colorBackgroundBotonVerMas);
+  align-self: flex-end;
+  margin: 0 20px 20px 0;
+}
+
+@media screen and (min-width: 768px) {
+
+  .ver-mas-seccion-documento-nivel-01,
+  .ver-mas-seccion-documento-nivel-02,
+  .ver-mas-seccion-documento-nivel-03,
+  .ver-mas-seccion-documento-nivel-04,
+  .ver-mas-seccion-documento-nivel-05,
+  .ver-mas-seccion-documento-nivel-06,
+  .ver-mas-seccion-documento-nivel-07,
+  .ver-mas-seccion-documento-nivel-08 {
+    width: 117px;
+  }
+}
+
+.ver-mas-seccion-documento-nivel-01 img,
+.ver-mas-seccion-documento-nivel-02 img,
+.ver-mas-seccion-documento-nivel-03 img,
+.ver-mas-seccion-documento-nivel-04 img,
+.ver-mas-seccion-documento-nivel-05 img,
+.ver-mas-seccion-documento-nivel-06 img,
+.ver-mas-seccion-documento-nivel-07 img,
+.ver-mas-seccion-documento-nivel-08 img {
+  width: 10px;
+  height: 10px;
+}
+
+
+.contenedor-ver-mas-seccion-documento-nivel-01,
+.contenedor-ver-mas-seccion-documento-nivel-02,
+.contenedor-ver-mas-seccion-documento-nivel-03,
+.contenedor-ver-mas-seccion-documento-nivel-04,
+.contenedor-ver-mas-seccion-documento-nivel-05,
+.contenedor-ver-mas-seccion-documento-nivel-06,
+.contenedor-ver-mas-seccion-documento-nivel-07,
+.contenedor-ver-mas-seccion-documento-nivel-08 {
+  display: flex;
+  height: 36px;
+  width: 100%; /*can be in percentage also.*/
+  line-height: 30px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.texto-ver-mas-seccion-documento-nivel-01,
+.texto-ver-mas-seccion-documento-nivel-02,
+.texto-ver-mas-seccion-documento-nivel-03,
+.texto-ver-mas-seccion-documento-nivel-04,
+.texto-ver-mas-seccion-documento-nivel-05,
+.texto-ver-mas-seccion-documento-nivel-06,
+.texto-ver-mas-seccion-documento-nivel-07,
+.texto-ver-mas-seccion-documento-nivel-08 {
+  display: none;
+  color: var(--colorTextoBotonVerMas);
+  font-size: 14px;
+  font-weight: bolder;
+  letter-spacing: 0.4px;
+  margin-left: 5px;
+}
+
+
+@media screen and (min-width: 768px) {
+
+  .texto-ver-mas-seccion-documento-nivel-01,
+  .texto-ver-mas-seccion-documento-nivel-02,
+  .texto-ver-mas-seccion-documento-nivel-03,
+  .texto-ver-mas-seccion-documento-nivel-04,
+  .texto-ver-mas-seccion-documento-nivel-05,
+  .texto-ver-mas-seccion-documento-nivel-06,
+  .texto-ver-mas-seccion-documento-nivel-07,
+  .texto-ver-mas-seccion-documento-nivel-08 {
+    display: inline-block;
+  }
+}
+
+#texto-ver-mas-seccion-documento-nivel-01,
+#texto-ver-mas-seccion-documento-nivel-02,
+#texto-ver-mas-seccion-documento-nivel-03,
+#texto-ver-mas-seccion-documento-nivel-04,
+#texto-ver-mas-seccion-documento-nivel-05,
+#texto-ver-mas-seccion-documento-nivel-06,
+#texto-ver-mas-seccion-documento-nivel-07,
+#texto-ver-mas-seccion-documento-nivel-08 {
+  margin: 0;
+  padding: 0;
+}

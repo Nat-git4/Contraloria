@@ -1,0 +1,101 @@
+/* grid-contenedor-opcion-nueva */ /* Reemplaza la class de arbol_DP_grid.css */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-nueva {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-nueva id-year-novedades ver-mas-opcion-nueva";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-nueva {
+      grid-gap: 20px;
+      grid-template-columns: 90px auto 178px;
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-nueva {
+      grid-template-columns: 90px auto 198px;
+    }
+  }
+
+  .imagen-opcion-nueva {
+    grid-area: imagen-opcion-nueva;
+  }
+
+  .id-year-novedades {
+    grid-area: id-year-novedades;
+  }
+
+  .ver-mas-opcion-nueva {
+    grid-area: ver-mas-opcion-nueva;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-nueva */
+
+
+/* grid-contenedor-panel-lista-boletines */
+
+  @supports (display: grid) {
+
+    .grid-contenedor-panel-lista-boletines {
+      display: grid;
+      grid-template-columns: auto;
+      grid-auto-flow: row;
+      grid-gap: 20px;
+    }
+
+    @media screen and (min-width: 768px) {
+      .grid-contenedor-panel-lista-boletines {
+        grid-gap: 30px;
+      }
+    }
+
+  }
+/* -> grid-contenedor-panel-lista-boletines */
+
+
+/* grid-contenedor-opcion-boletin */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-opcion-boletin {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 90px auto 90px;
+    grid-template-areas: "imagen-opcion-boletin id-boletin ver-mas-opcion-boletin";
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-opcion-boletin {
+      grid-gap: 20px;
+      grid-template-columns: 90px auto 178px;
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-opcion-boletin {
+      grid-template-columns: 90px auto 198px;
+    }
+  }
+
+  .imagen-opcion-boletin {
+    grid-area: imagen-opcion-boletin;
+  }
+
+  .id-boletin {
+    grid-area: id-boletin;
+  }
+
+  .ver-mas-opcion-boletin {
+    grid-area: ver-mas-opcion-boletin;
+  }
+
+}
+
+/* -> grid-contenedor-opcion-boletin */

@@ -1,0 +1,328 @@
+/* grid-contenedor-header */
+
+@supports(display: grid) {
+
+  .grid-contenedor-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "franja-gov-co-header"
+      "franja-logo-buscador"
+      "franja-menu-institucional"
+      "franja-migas";
+  }
+
+  .franja-gov-co-header {
+    grid-area: franja-gov-co-header;
+  }
+
+  .franja-logo-buscador {
+    grid-area: franja-logo-buscador;
+  }
+
+  .franja-menu-institucional {
+    grid-area: franja-menu-institucional;
+  }
+
+  .franja-migas {
+    grid-area: franja-migas;
+  }
+}
+
+/* -> grid-contenedor-header */
+
+/* grid-contenedor-franja-gov-co-header */
+
+@supports(display: grid) {
+
+  .grid-contenedor-franja-gov-co-header {
+    display: grid;
+    grid-template-columns: 0fr 1fr 2fr;
+    grid-template-areas: "left-panel-franja-gov-co-header contenido-franja-gov-co-header right-panel-franja-gov-co-header";
+  }
+
+  @media screen and (min-width: 1200px) {
+
+    /* 1140px + 30px x 2 */
+    .grid-contenedor-franja-gov-co-header {
+      grid-template-columns: 3% auto 3%;
+    }
+  }
+
+  .contenido-franja-gov-co-header {
+    grid-area: contenido-franja-gov-co-header;
+  }
+
+  .left-panel-franja-gov-co-header {
+    grid-area: left-panel-franja-gov-co-header;
+  }
+
+  .right-panel-franja-gov-co-header {
+    grid-area: right-panel-franja-gov-co-header;
+  }
+}
+
+/* -> grid-contenedor-franja-gov-co-header */
+
+/* grid-contenedor-logo-gov-co-sencillo */
+
+@supports(display: grid) {
+
+  .grid-contenedor-logo-gov-co-sencillo {
+    display: grid;
+    grid-template-columns: 1.3fr 4fr 4fr 2.5fr;
+    grid-template-areas: ". logo-gov-co-header idioma-y-funcionarios .";
+  }
+
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-logo-gov-co-sencillo {
+      grid-template-columns: 0.5fr 1fr 1.5fr 2fr 0.5fr;
+      grid-template-areas: ". logo-gov-co-header idioma-y-funcionarios .";
+    }
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-logo-gov-co-sencillo {
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-areas: "logo-gov-co-header idioma-y-funcionarios";
+    }
+  }
+
+  .logo-gov-co-header {
+    grid-area: logo-gov-co-header;
+  }
+
+  .idioma-y-funcionarios {
+    grid-area: idioma-y-funcionarios;
+  }
+
+}
+
+/* -> grid-contenedor-logo-gov-co-sencillo */
+
+/* grid-contenedor-franja-logo-buscador */
+
+@supports(display: grid) {
+
+  .grid-contenedor-franja-logo-buscador {
+    display: grid;
+    grid-template-columns: 0 1fr 0;
+    grid-template-areas: "left-panel-logo-buscador contenido-logo-buscador right-panel-logo-buscador";
+  }
+
+  @media screen and (min-width: 1200px) {
+
+    /* 1140px + 30px x 2 */
+    .grid-contenedor-franja-logo-buscador {
+      grid-template-columns: 1% auto 1%;
+    }
+  }
+
+  .contenido-logo-buscador {
+    grid-area: contenido-logo-buscador;
+  }
+
+  .left-panel-logo-buscador {
+    grid-area: left-panel-logo-buscador;
+  }
+
+  .right-panel-logo-buscador {
+    grid-area: right-panel-logo-buscador;
+  }
+}
+
+/* -> grid-contenedor-franja-logo-buscador */
+
+/* grid-contenedor-logo-buscador */
+
+@supports(display: grid) {
+
+  .grid-contenedor-logo-buscador {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "panel-logo-icfes panel-logo-SLRDC icon-menu-franja-menu-institucional";
+    column-gap: 20px;
+  }
+
+@media screen and (max-width: 377px) {
+  .grid-contenedor-logo-buscador {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "panel-logo-icfes"
+      "panel-logo-SLRDC"
+      "icon-menu-franja-menu-institucional";
+    row-gap: 20px;
+  }
+}
+
+@media screen and (min-width: 377px) and (max-width: 477px) {
+  .grid-contenedor-logo-buscador {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "panel-logo-icfes icon-menu-franja-menu-institucional"
+      "panel-logo-SLRDC icon-menu-franja-menu-institucional";
+    column-gap: 20px;
+    row-gap: 30px;
+  }
+}
+
+  @media screen and (min-width: 700px) {
+    .grid-contenedor-logo-buscador {
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-areas: "panel-logo-icfes panel-logo-SLRDC icon-menu-franja-menu-institucional";
+      column-gap: 50px;
+    }
+  }
+
+  @media screen and (min-width: 950px) {
+    .grid-contenedor-logo-buscador {
+      grid-template-columns: 0.2fr 5fr 0.5fr;
+      grid-template-areas: "panel-logo-icfes contenedor-franja-menu-institucional panel-logo-SLRDC";
+      column-gap: 5px;
+      row-gap: 1px;
+    }
+  }
+
+  .panel-logo-icfes {
+    grid-area: panel-logo-icfes;
+  }
+
+  .contenedor-franja-menu-institucional {
+    grid-area: contenedor-franja-menu-institucional
+  }
+
+  .panel-logo-SLRDC {
+    grid-area: panel-logo-SLRDC;
+  }
+
+  .icon-menu-franja-menu-institucional {
+    grid-area: icon-menu-franja-menu-institucional;
+  }
+}
+
+/* -> grid-contenedor-logo-buscador */
+
+/* grid-contenedor-franja-menu-institucional */
+
+@supports(display: grid) {
+
+  .grid-contenedor-franja-menu-institucional {
+    display: grid;
+    grid-template-columns: 0 1fr 0;
+    grid-template-areas: "left-panel-franja-menu-institucional contenido-franja-menu-institucional right-panel-franja-menu-institucional";
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-franja-menu-institucional {
+      grid-template-columns: 0 1fr 0;
+    }
+  }
+
+  .contenido-franja-menu-institucional {
+    grid-area: contenido-franja-menu-institucional;
+  }
+
+  .left-panel-franja-menu-institucional {
+    grid-area: left-panel-franja-menu-institucional;
+  }
+
+  .right-panel-franja-menu-institucional {
+    grid-area: right-panel-franja-menu-institucional;
+  }
+}
+
+/* -> grid-contenedor-franja-menu-institucional */
+
+/* grid-contenedor-menu-institucional */
+/* ====== LAYOUT ====== */
+@supports(display: grid) {
+
+  .grid-contenedor-menu-institucional {
+    display: grid;
+    grid-template-columns: 1fr; /* solo una columna en móvil */
+    grid-template-areas:
+      "icon-menu-franja-menu-institucional"
+      "menu-vertical-franja-menu-institucional";
+    grid-row-gap: 10px; /* separación vertical */
+  }
+
+  @media screen and (min-width: 950px) {
+    .grid-contenedor-menu-institucional {
+      grid-template-columns: 1fr; 
+      grid-template-areas: "menu-horizontal-franja-menu-institucional";
+    }
+  }
+
+  .menu-horizontal-franja-menu-institucional {
+    grid-area: menu-horizontal-franja-menu-institucional;
+  }
+
+  .icon-menu-franja-menu-institucional {
+    grid-area: icon-menu-franja-menu-institucional;
+    justify-self: end;   /* el icono a la derecha */
+  }
+
+  .menu-vertical-franja-menu-institucional {
+    grid-area: menu-vertical-franja-menu-institucional;
+    grid-column: 1 / -1; /* que ocupe toda la fila */
+  }
+}
+
+/* -> grid-contenedor-menu-institucional */
+
+
+/* grid-contenedor-panel-casilla-botones-en-header */
+
+@supports(display: grid) {
+
+  .grid-contenedor-panel-casilla-botones-en-header {
+    display: grid;
+    grid-template-columns: 1fr 40px;
+    grid-template-areas: "input-casilla-busqueda-en-header boton-buscar-texto-en-header";
+    grid-row-gap: 0;
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-panel-casilla-botones-en-header {
+      grid-template-columns: 1fr 40px;
+      /* No se asigna margen a la derecha */
+      grid-template-areas: "input-casilla-busqueda-en-header boton-buscar-texto-en-header";
+    }
+  }
+
+  .input-casilla-busqueda-en-header {
+    grid-area: input-casilla-busqueda-en-header;
+  }
+
+  .boton-buscar-texto-en-header {
+    grid-area: boton-buscar-texto-en-header;
+  }
+}
+
+/* -> grid-contenedor-panel-casilla-botones-en-header */
+
+/* grid-contenedor-panel-casilla-botones-en-header */
+
+@supports(display: grid) {
+
+  .grid-contenedor-panel-casilla-botones-en-header {
+    display: grid;
+    grid-template-columns: 1fr 16px 40px;
+    grid-template-areas: "form-casilla-busqueda-en-header boton-clear-texto-en-header boton-buscar-texto-en-header";
+    grid-row-gap: 0;
+  }
+
+  .form-casilla-busqueda-en-header {
+    grid-area: form-casilla-busqueda-en-header;
+  }
+
+  .boton-clear-texto-en-header {
+    grid-area: boton-clear-texto-en-header;
+  }
+
+  .boton-buscar-texto-en-header {
+    grid-area: boton-buscar-texto-en-header;
+  }
+}
+
+/* -> grid-contenedor-panel-casilla-botones-en-header */

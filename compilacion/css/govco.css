@@ -1,0 +1,446 @@
+/* BARRA DE HERRAMIENTAS */
+.barra-accesibilidad-letra{
+  width: 100%;
+  align-items: center;
+  text-align: center;
+}
+
+.barra-accesibilidad-letra .titulo-barra-accesibilidad{
+color: #000;
+font-family: Montserrat-SemiBold;
+font-size: 20px;
+margin: 0px;
+}
+.govco-adjust:before {
+	content: '\e803';
+}
+.barra-accesibilidad-letra .descripcion-barra-accesibilidad{
+  color: #4B4B4B;
+  font-family: WorkSans-Regular;
+  font-size: 16px;
+  margin: 0px;
+}
+
+.menu-lateral-herramientas-govco {
+    height: 143px;
+    width: 48px;
+    position: fixed;
+    right: 0;
+    top: 35%;
+    background-color: #004884 !important;
+    border-radius: 10px 0px 0px 10px;
+    opacity: 1;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 12px;
+    padding-bottom: 20px;
+    align-items: center;
+}
+
+.menu-lateral-herramientas-govco button
+{
+  line-height: inherit;
+}
+
+.menu-lateral-herramientas-govco .icon-contraste {
+    background: #004884;
+    width: 48px;
+    height: 40px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+}
+
+.menu-lateral-herramientas-govco .icon-contraste::after {
+    background: #fff;
+    content: "\e803";
+    font-family: "govco-font";
+    height: 24px;
+    width: 24px;
+    color: #004884;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.menu-lateral-herramientas-govco #titlecontraste {
+    text-align: left;
+    position: absolute;
+    background: #3366CC;
+    color: #fff;
+    line-height: normal !important;
+    font-family: WorkSans-Medium !important;
+    font-size: 14px;
+    margin-top: -8px;
+    opacity: 0;
+    width: 172px;
+    height: 40px;
+    border-radius: 10px 0px 0px 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+
+.menu-lateral-herramientas-govco  button:hover #titlecontraste{
+    opacity: 1;
+    visibility: visible;
+    margin-left: -135px;
+}
+
+.icon-contraste:hover::after  {
+  background: #fff;
+  content: "\e803";
+  font-family: "govco-font";
+  height: 24px;
+  width: 24px;
+  color: #3366CC;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-radius: 5px;
+  opacity: 1;
+  position:relative;
+}
+
+.icon-contraste:focus #titlecontraste {
+    font-family: WorkSans-Medium !important;
+    opacity: 1;
+    line-height: normal!important;
+    visibility: visible;
+    margin-left: -136px;
+    outline: 2px solid #000;
+    outline-offset: 2px;
+  }
+
+.icon-contraste:focus::after  {
+    background: #fff;
+    content: "\e803";
+    font-family: "govco-font";
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.menu-lateral-herramientas-govco .icon-reducir {
+    background: #004884;
+    text-align: center;
+    width: 48px;
+    height: 40px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+}
+
+.menu-lateral-herramientas-govco .icon-reducir::after {
+    background: #fff;
+    content: "\ec2a";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #004884;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.menu-lateral-herramientas-govco #titledisminuir {
+    text-align: left;
+    position: absolute;
+    background: #3366CC;
+    color: #fff;
+    line-height: normal !important;
+    font-family: WorkSans-Medium !important;
+    font-size: 14px;
+    margin-top: -8px;
+    opacity: 0;
+    width: 172px;
+    height: 40px;
+    border-radius: 10px 0 0 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+
+.menu-lateral-herramientas-govco button:hover #titledisminuir {
+    opacity: 1;
+    visibility: visible;
+    margin-left: -135px;
+}
+
+.icon-reducir:hover::after  {
+  background: #fff;
+  content: "\ec2a";
+  font-family: "govco-font";
+  line-height: 0;
+  height: 24px;
+  width: 24px;
+  color: #3366CC;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-radius: 5px;
+  opacity: 1;
+  position:relative;
+}
+
+.icon-reducir:focus #titledisminuir {
+    font-family: WorkSans-Medium !important;
+    opacity: 1;
+    line-height: normal!important;
+    visibility: visible;
+    margin-left: -136px;
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+ .icon-reducir:focus::after  {
+    background: #fff;
+    content: "\ec2a";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.menu-lateral-herramientas-govco .icon-aumentar {
+    background: #004884;
+    text-align: center;
+    width: 48px;
+    height: 40px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+}
+
+.menu-lateral-herramientas-govco .icon-aumentar::after {
+    background: #fff;
+    content: "\ec29";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #004884;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.menu-lateral-herramientas-govco #titleaumentar {
+    text-align: left;
+    position: absolute;
+    background: #3366CC;
+    color: #fff;
+    line-height: normal !important;
+    font-family: WorkSans-Medium !important;
+    font-size: 14px;
+    margin-top: -8px;
+    opacity: 0;
+    width: 172px;
+    height: 40px;
+    border-radius: 10px 0 0 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+
+.menu-lateral-herramientas-govco button:hover #titleaumentar {
+    opacity: 1;
+    visibility: visible;
+    margin-left: -135px;
+}
+
+.icon-aumentar:hover::after  {
+  background: #fff;
+  content: "\ec29";
+  font-family: "govco-font";
+  line-height: 0;
+  height: 24px;
+  width: 24px;
+  color: #3366CC;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-radius: 5px;
+  opacity: 1;
+  position:relative;
+}
+
+.icon-aumentar:focus #titleaumentar {
+    font-family: WorkSans-Medium !important;
+    opacity: 1;
+    line-height: normal!important;
+    visibility: visible;
+    margin-left: -136px;
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+.icon-aumentar:focus::after  {
+    background: #fff;
+    content: "\ec29";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.active-menu-lateral-herramientas-govco {
+    background-color: #3366CC !important;
+}
+
+.active-menu-lateral-herramientas-govco.icon-aumentar::after {
+    background: #fff;
+    content: "\ec29";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.active-menu-lateral-herramientas-govco.icon-reducir::after {
+    background: #fff;
+    content: "\ec2a";
+    font-family: "govco-font";
+    line-height: 0;
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+.active-menu-lateral-herramientas-govco.icon-contraste::after {
+    background: #fff;
+    content: "\e803";
+    font-family: "govco-font";
+    height: 24px;
+    width: 24px;
+    color: #3366CC;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 5px;
+    opacity: 1;
+    position:relative;
+}
+
+/* Espacio para elementos unicos a contrastar */
+
+/* Mí ides es que si una franja azul va amarilla por ejemplo como es un caso
+   que en otra entidad puede ser de roja a verde, o de gris a amarilla se 
+   agregue en este apartado pues toca crear una clase de estilos unica para 
+   esos elementos como el siguiente ejemplo:
+   
+   .estilos-modo-oscuro-govco       		 +     franja-menu-institucional
+   {parte que indica el modo oscuro o claro  +     la clase que ya tenemos} 
+   
+   .estilos-modo-oscuro-govco-franja-menu-institucional {
+	   background-color: *el color al que queramos pasar*;
+   }
+   .estilos-modo-claro-govco-franja-menu-institucional {
+	   background: *en este caso el color por defecto*;
+   }
+*/
+
+.estilos-modo-oscuro-govco-franja-menu-institucional {
+   background-color: red;
+}
+.estilos-modo-claro-govco-franja-menu-institucional {
+   background: var(--colorBackgroundFranjaMenuInstitucional);
+}
+
+/* -> Espacio para elementos unicos a contrastar */
+
+/* -> BARRA DE HERRAMIENTAS */
+
+/* VOLVER ARRIBA */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  text-align: justify;
+}
+
+.btn-volver-arriba-herramienta-govco {
+  z-index: 9999;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  background: #004884 !important;
+  color: white;
+  border: 1px solid white;
+  border-radius: 100%;
+  cursor: pointer;
+  transform: translateY(100px);
+  transition: 0.3s;
+}
+
+.btn-volver-arriba-herramienta-govco-on {
+  transform: translateY(0);
+}
+
+/* -> VOLVER ARRIBA */

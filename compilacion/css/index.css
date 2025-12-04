@@ -1,0 +1,266 @@
+.contenedor-miga-inicio a::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 10px;
+  height: 10px;
+  background: none;
+  background-size: contain;
+  margin: 0 10px;
+}
+
+.titulo-principal {
+  margin-top: 20px;
+  width: 100%;
+  color: var(--colorTextoTituloPrincipal);
+  font-size: var(--letraTituloH1PrincipalSmallest);
+  font-weight: 500;
+  line-height: 1.5em;
+  text-align: start;
+  padding: 0px 25px 0 25px;
+}
+
+@media screen and (min-width: 576px) {
+  .titulo-principal {
+    font-size: var(--letraTituloH1PrincipalSmall);
+    margin-top: 30px;
+    padding: 0;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .titulo-principal {
+    font-size: var(--letraTituloH1PrincipalNormal);
+    margin-top: 30px;
+  }
+}
+
+.ultima-actualizacion {
+	margin-top: 15px;
+	width: 100%;
+	color: var(--colorTextoUltimaActualizacion);
+	font-size: var(--letra14);
+	line-height: 18px;
+	font-weight: 400;
+	text-align: start;
+	padding: 0px 25px 0 25px;
+}
+
+@media screen and (min-width: 768px) {
+  .ultima-actualizacion {
+    margin-top: 20px;
+  }
+}
+
+.titulo-auxiliar {
+  display: flex;
+  color: var(--colorTextoTituloAuxiliar);
+  font-size: var(--letraTituloH2AuxiliarSmall);
+  font-weight: normal;
+  line-height: 23px;
+  justify-content: start;
+  text-align: start;
+  padding: 0px 25px 0 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 576px) {
+  .titulo-auxiliar {
+    padding: 0;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .titulo-auxiliar {
+    font-size: var(--letraTituloH2AuxiliarNormal);
+    margin-bottom: 30px;
+  }
+}
+
+.titulo-auxiliar p {
+  width: 100%;
+}
+
+.navegacion-modulos,
+.navegacion-modulos-auxiliar {
+  padding: 0 25px 0 25px;
+  margin-bottom: 50px;
+}
+
+@media screen and (min-width: 576px) {
+  .navegacion-modulos {
+    padding: 0;
+  }
+}
+
+.grid-contenedor-navegacion-modulos,
+.grid-contenedor-navegacion-modulos-auxiliar {
+  justify-content: center;
+}
+
+@media screen and (min-width: 992px) {
+  .grid-contenedor-navegacion-modulos,
+  .grid-contenedor-navegacion-modulos-auxiliar {
+    justify-content: left;
+  }
+  }
+
+.modulo {
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border-radius: 1em;
+  /* transition: .3s box-shadow ease,.3s transform ease; */
+  /* box-shadow: 0 0px 7px rgb(255 4 4 / 10%); */
+  transition: transform 0.7s ease;
+  box-shadow: 0px 3px 20px #00000014;
+}
+
+.modulo:hover {
+  /* box-shadow: 0 3px 5px 0 rgb(51 102 204 / 29%); */
+  transform: translateY(-10px);
+}
+
+.modulo:hover .contenedor-modulo {
+  background-color: var(--color--White-2);
+}
+
+.modulo:hover .titulo-modulo {
+  background-color: var(--color--White-2);
+}
+
+.modulo div {
+  z-index: 2;
+}
+
+.contenedor-modulo {
+  width: 100%; 
+  border-radius: 1em;
+  background-color: var(--colorBackgroundModulo);
+}
+
+.grid-contenedor-modulo {
+  height: 100%;
+}
+
+.imagen-modulo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagen-modulo img {
+  width: 320px; 
+  height: auto; 
+  border-radius: 1em 1em 0 0;
+  transition: 0.25s ease-in-out all;
+}
+
+.icono-chico img {
+  width: 60px;
+  height: 60px;
+}
+
+.suin img {
+  width: 51px;
+  height: 30px;
+}
+
+.sucop img {
+  width: 107px;
+  height: 30px;
+}
+
+.simi img {
+  width: 70.3px;
+  height: 30px;
+}
+
+.titulo-modulo {
+  height: 76px;
+  color: var(--colorTextoTituloModulo);
+  font-size: var(--letraTituloModuloSmall);
+  font-weight: 500;
+  line-height: 1.688rem;
+  text-align: start;
+  padding: 16px 10px 0 15px;
+  z-index: 999999;
+  background-color: var(--colorBackgroundModulo);
+  margin-bottom: 20px;
+  text-decoration: underline !important;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+@media screen and (min-width: 768px) {
+  .titulo-modulo {
+    font-size: var(--letraTituloModuloNormal);
+  }
+}
+
+.titulo-modulo:hover {
+  color: var(--colorTextoTituloModuloHover);
+}
+
+.titulo-modulo:visited {
+  color: var(--colorTextoTituloModuloVisited);
+}
+
+.titulo-modulo p {
+  margin: auto;
+}
+
+.descripcion-modulo {
+  height: 164px;
+  color: var(--colorTextoDescripcionModulo);
+  font-size: var(--letraDescripcionModuloSmall);
+  line-height: 1.5rem;
+  text-align: start;
+  margin: 5px 15px 10px 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .descripcion-modulo {
+    font-size: var(--letraDescripcionModuloNormal);
+  }
+}
+
+.barra-texto-buscador {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .barra-texto-buscador {
+    justify-content: flex-start;
+  }
+}
+
+.cotenido-barra-texto-buscador {
+  border: 1px solid #ccc;
+  width: 90%;
+  height: 54px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cotenido-barra-texto-buscador input {
+  border: none;
+  outline: none;
+  margin: 10px 20px;
+  width: 100%;
+}
+
+.cotenido-barra-texto-buscador img {
+  width: 30px;
+  cursor: pointer;
+}
+
+.lupa-barra-texto-buscador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  background-color: var(--color--green-5);
+}

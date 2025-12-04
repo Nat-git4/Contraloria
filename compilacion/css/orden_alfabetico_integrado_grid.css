@@ -1,0 +1,26 @@
+/* grid-contenedor-panel-materias-letra-integrado */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-panel-materias-letra-integrado {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 20px;
+    grid-auto-flow: row;
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-panel-materias-letra-integrado {
+      grid-gap: 30px;
+    }
+  }
+
+  @media screen and (min-width: 1200px) { /* 1140px + 30px x 2 */
+    .grid-contenedor-panel-materias-letra-integrado {
+      grid-template-columns: 1140px;
+    }
+  }
+
+}
+
+/* -> grid-contenedor-panel-materias-letra-integrado */

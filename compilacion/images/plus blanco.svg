@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="11px" height="10px" viewBox="0 0 11 10" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>Plus Blanco</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Recursos" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-HD" transform="translate(-801.000000, -120.000000)">
+            <g id="Plus-Blanco" transform="translate(796.214286, 115.000000)">
+                <polygon id="Bounds" points="0 0 20 0 20 20 0 20"></polygon>
+                <path d="M11,5 L11,9 L15,9 L15,11 L11,11 L11,15 L9,15 L9,11 L5,11 L5,9 L9,9 L9,5 L11,5 Z" id="Plus-Icon" fill="#FFFFFF"></path>
+            </g>
+        </g>
+    </g>
+</svg>

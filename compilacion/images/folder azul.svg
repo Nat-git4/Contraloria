@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="17px" height="14px" viewBox="0 0 17 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>Folder Azul</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Recursos" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-HD" transform="translate(-516.000000, -214.000000)">
+            <g id="Folder-Azul" transform="translate(514.428571, 211.000000)">
+                <polygon id="Bounds" points="0 0 20 0 20 20 0 20"></polygon>
+                <path d="M8.33333333,3.33333333 L3.33333333,3.33333333 C2.41666667,3.33333333 1.675,4.08333333 1.675,5 L1.66666667,15 C1.66666667,15.9166667 2.41666667,16.6666667 3.33333333,16.6666667 L16.6666667,16.6666667 C17.5833333,16.6666667 18.3333333,15.9166667 18.3333333,15 L18.3333333,6.66666667 C18.3333333,5.75 17.5833333,5 16.6666667,5 L10,5 L8.33333333,3.33333333 L8.33333333,3.33333333 Z" id="Icon" fill="#20479D"></path>
+            </g>
+        </g>
+    </g>
+</svg>

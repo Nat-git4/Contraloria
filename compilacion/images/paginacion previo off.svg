@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>Paginacion Previo Off</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Recursos" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-HD" transform="translate(-514.000000, -297.000000)">
+            <g id="Paginacion-Previo-Off" transform="translate(514.000000, 297.000000)">
+                <rect id="Base" stroke="#D5D8DB" fill="#FFFFFF" x="0.5" y="0.5" width="35" height="35" rx="4"></rect>
+                <polygon id="Back" fill="#343536" points="20.015 13 14 18.013 20.015 23.025"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

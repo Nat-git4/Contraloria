@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200pt" height="1200pt" version="1.1" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+ <g stroke="#fff" stroke-miterlimit="10" stroke-width="2">
+  <path transform="scale(12)" d="m10 50c0 22.092 18 40 40 40v-80c-22 0-40 17.909-40 40z" fill="#fff"/>
+  <path transform="scale(12)" d="m90 50c0 14.291-7.624 27.496-20 34.641-12.376 7.1455-27.624 7.1455-40 0-12.376-7.1452-20-20.35-20-34.641s7.624-27.496 20-34.641c12.376-7.1455 27.624-7.1455 40 0 12.376 7.1452 20 20.35 20 34.641" fill="none"/>
+ </g>
+</svg>

@@ -1,0 +1,218 @@
+.contenedor-opcion-nueva { /* Debe estar en auto, porque si está en 100% se ve excesivamente alto cuando se abre el panel-lista-entidades */
+  height: auto;
+}
+
+.imagen-opcion-year {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  justify-self: left;
+  align-items: center;
+  justify-content: center;
+  margin: var(--margenVerticalImagenOpcionSmall) 0 var(--margenVerticalImagenOpcionSmall) 40px;
+  background-color: var(--colorBackgroundImagenOpcionYearNovedades);
+}
+
+@media screen and (min-width: 768px) {
+  .imagen-opcion-year {
+    margin: var(--margenVerticalImagenOpcionNormal) 0 var(--margenVerticalImagenOpcionNormal) 40px;
+  }
+}
+
+.imagen-opcion-year img { /* No se usa en DP, pues se trabajo con material-symbols */
+  width: 35px;
+  border-radius: 4px;
+}
+
+.imagen-opcion-year-style {
+  color: var(--colorImagenOpcion);
+  font-size: 30px;
+}
+
+
+.id-year-novedades {
+  display: flex;
+  width: 100%;
+  color: var(--colorTextoIdYearNovedades);
+  font-size: var(--letraOpcionNuevaSmall);
+  line-height: var(--letraLineHeightOpcionNuevaSmall);
+  font-weight: 500;
+  align-items: center;
+  margin: 20px 0 20px 0; /* Debe mantenerse para los casos en que el título es muy extenso y se requiere margen superior e inferior */
+}
+
+@media screen and (min-width: 768px) {
+  .id-year-novedades {
+    font-size: var(--letraOpcionNuevaNormal);
+    line-height: var(--letraLineHeightOpcionNuevaNormal);
+  }
+}
+
+.id-year-novedades p {
+  margin: auto;
+}
+
+
+.panel-lista-boletines {
+  display: none;
+  margin: 0 20px 20px 20px;
+}
+
+@media screen and (min-width: 768px) {
+ .panel-lista-boletines {
+   margin: 0 30px 30px 30px;
+ }
+}
+
+.contenedor-panel-lista-boletines {
+}
+
+.grid-contenedor-panel-lista-boletines {
+}
+
+.opcion-boletin {
+  height: auto;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.contenedor-opcion-boletin {
+  height: 100%;
+  width: 100%;
+  border: 1px solid var(--colorBordeOpcionBoletin);
+  border-radius: var(--borderRadiusBotones);
+  background-color: var(--colorBackgroundOpcionBoletin);
+  box-shadow: 0 3px 7px 0 var(--colorGrisSombra);
+}
+
+.grid-contenedor-opcion-boletin {
+  height: 100%;
+  align-content: center;
+}
+
+.imagen-opcion-boletin {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  justify-self: left;
+  align-items: center;
+  justify-content: center;
+  margin: var(--margenVerticalImagenOpcionSmall) 0 var(--margenVerticalImagenOpcionSmall) 40px;
+  background-color: var(--colorBackgroundImagenOpcionBoletin);
+}
+
+@media screen and (min-width: 768px) {
+  .imagen-opcion-boletin {
+    margin: var(--margenVerticalImagenOpcionNormal) 0 var(--margenVerticalImagenOpcionNormal) 40px;
+  }
+}
+
+.imagen-opcion-boletin img { /* No se usa en DP, pues se trabajo con material-symbols */
+  width: 30px;
+  border-radius: 4px;
+}
+
+.imagen-opcion-boletin-style {
+  color: var(--colorImagenOpcion);
+  font-size: 30px;
+}
+
+.id-boletin {
+  display: flex;
+  color: var(--colorTextoIdBoletin);
+  font-size: var(--letraOpcionNuevaSmall);
+  line-height: var(--letraLineHeightOpcionNuevaSmall);
+  font-weight: var(--enfasisOpciones);
+  align-items: center;
+  margin: 20px 0 20px 0; /* Debe mantenerse para los casos en que el título es muy extenso y se require margen superior e inferior */
+}
+
+@media screen and (min-width: 768px) {
+  .id-boletin {
+    font-size: var(--letraOpcionNuevaNormal);
+    line-height: var(--letraLineHeightOpcionNuevaNormal);
+  }
+}
+
+
+.ver-mas-opcion-boletin {
+  height: 40px;
+  width: 40px;
+  background-color: var(--colorBackgroundBotonVerMas);
+  align-self: center;
+  border: none;
+  border-radius: 20px;
+  font-family: 'Roboto', sans-serif;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 576px) {
+  .ver-mas-opcion-boletin {
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .ver-mas-opcion-boletin {
+    width: 138px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .ver-mas-opcion-boletin {
+    width: 158px;
+  }
+}
+
+.contenedor-ver-mas-opcion-boletin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-boletin {
+    justify-content: flex-start;
+  }
+}
+
+.contenedor-ver-mas-opcion-boletin-style {
+  color: var(--colorImagenOpcion);
+  font-size: var(--fontSizeMaterialIconNormal);
+  text-align: end;
+  margin-right: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-ver-mas-opcion-boletin-style {
+    width: 25%;
+    margin-right: var(--margenRightMaterialIconConsultar);
+  }
+}
+
+.texto-ver-mas-opcion-boletin {
+  display: none;
+  color: var(--colorTextoBotonVerMas);
+  font-size: var(--letra12);
+  font-weight: 500;
+}
+
+@media screen and (min-width: 768px) {
+  .texto-ver-mas-opcion-boletin {
+    display: inline-flex;
+    width: 75%;
+    font-size: var(--letra14);
+    justify-content: flex-start;
+    padding-left: 25px;
+  }
+}
+
+#texto-ver-mas-opcion-boletin {
+  margin: 0;
+  padding: 0;
+}

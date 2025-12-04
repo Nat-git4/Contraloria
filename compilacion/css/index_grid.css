@@ -1,0 +1,113 @@
+/* grid-contenedor-contenido */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-contenido {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-areas:  "panel-gestor"
+							"contenedor-buscador-index"
+                            "seleccion-modulo"
+                            "navegacion-modulos";
+	  gap: 35px;
+    }
+  
+    .barra-texto-buscador {
+      grid-area: barra-texto-buscador;
+    }
+  
+    .seleccion-modulo {
+      grid-area: seleccion-modulo;
+    }
+  
+    .navegacion-modulos {
+      grid-area: navegacion-modulos;
+    }
+
+}
+
+/* -> grid-contenedor-contenido */
+
+/* grid-contenedor-panel-gestor */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-panel-gestor {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: "titulo-gestor"
+						 "ultima-actualizacion";
+  }
+
+  .titulo-gestor {
+    grid-area: titulo-gestor;
+  }
+
+  .ultima-actualizacion {
+    grid-area: ultima-actualizacion;
+  }
+
+}
+
+/* -> grid-contenedor-panel-gestor */
+
+/* grid-contenedor-navegacion-modulos */
+/* grid-contenedor-navegacion-modulos-auxiliar */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-navegacion-modulos,
+  .grid-contenedor-navegacion-modulos-auxiliar {
+    display: grid;
+    grid-template-columns: minmax(100px, 322px); /* minmax(100px, 250px) */
+    grid-gap: 90px;
+    grid-auto-flow: row;
+	justify-content: center;
+  }
+
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-navegacion-modulos,
+    .grid-contenedor-navegacion-modulos-auxiliar {
+      grid-template-columns: repeat(2, minmax(100px, 322px)); /* minmax(100px, 250px) */
+    }
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-navegacion-modulos,
+    .grid-contenedor-navegacion-modulos-auxiliar {
+      grid-template-columns: repeat(3, minmax(100px, 322px)); /* minmax(100px, 250px) */
+    }
+  }
+
+}
+
+/* -> grid-contenedor-navegacion-modulos-auxiliar */
+/* -> grid-contenedor-navegacion-modulos */
+
+/* grid-contenedor-modulo */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-modulo {
+    display: grid;
+    grid-template-columns: 100%;  
+    grid-template-areas: "imagen-modulo"
+                         "titulo-modulo"
+                         "descripcion-modulo";
+  }
+
+  .imagen-modulo {
+    grid-area: imagen-modulo;
+  }
+
+  .titulo-modulo {
+    grid-area: titulo-modulo;
+  }
+
+  .descripcion-modulo {
+    grid-area: descripcion-modulo;
+  }
+
+}
+
+/* -> grid-contenedor-modulo */

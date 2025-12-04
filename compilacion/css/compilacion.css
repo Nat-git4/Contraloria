@@ -1,0 +1,209 @@
+.panel-lista-entidades,
+.panel-lista-opciones-nivel-01,
+.panel-lista-opciones-nivel-02,
+.panel-lista-opciones-nivel-03 {
+  display: none;
+  margin: 20px 0 0 10px;
+
+}
+
+@media screen and (min-width: 576px) {
+
+  .panel-lista-entidades,
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03 {
+    margin: 20px 0 0 20px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+
+  .panel-lista-entidades,
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03 {
+    margin: 20px 0 0 30px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+
+  .panel-lista-entidades,
+  .panel-lista-opciones-nivel-01,
+  .panel-lista-opciones-nivel-02,
+  .panel-lista-opciones-nivel-03 {
+    margin: 20px 0 0 50px;
+  }
+}
+
+.opcion-entidad,
+.opcion-nivel-01,
+.opcion-nivel-02,
+.opcion-nivel-03 {
+  cursor: pointer;
+  height: auto;
+  width: 100%;
+  padding: 0;
+}
+
+.contenedor-opcion-entidad,
+.contenedor-opcion-nivel-01,
+.contenedor-opcion-nivel-02,
+.contenedor-opcion-nivel-03 {
+  height: auto;
+  width: 100%;
+  border: 1px solid var(--bordeGris);
+  border-radius: 4px;
+  background-color: var(--colorBackgroundOpcionNueva);
+}
+
+.contenedor-opcion-entidad:hover,
+.contenedor-opcion-nivel-01:hover,
+.contenedor-opcion-nivel-02:hover,
+.contenedor-opcion-nivel-03:hover {
+  border: 1px solid var(--bordeAzulOscuro);
+  border-radius: 4px;
+  background-color: var(--colorBackgroundOpcionNuevaHover);
+}
+
+.grid-contenedor-opcion-entidad,
+.grid-contenedor-opcion-nivel-01,
+.grid-contenedor-opcion-nivel-02,
+.grid-contenedor-opcion-nivel-03 {
+  height: 100%;
+  align-content: center;
+}
+
+.imagen-opcion-entidad,
+.imagen-opcion-nivel-01,
+.imagen-opcion-nivel-02,
+.imagen-opcion-nivel-03 {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  background-color: var(--colorBackgroundImagenOpcionNueva);
+  align-self: center;
+  align-content: center;
+  justify-content: center;
+  margin: 20px 0 20px 20px;
+  border-radius: 4px;
+}
+
+.imagen-opcion-entidad img,
+.imagen-opcion-nivel-01 img,
+.imagen-opcion-nivel-02 img,
+.imagen-opcion-nivel-03 img {
+  width: 30px;
+  border-radius: 4px;
+}
+
+.id-entidad,
+.id-opcion-nivel-01,
+.id-opcion-nivel-02,
+.id-opcion-nivel-03 {
+  display: flex;
+  margin: 20px 0 20px 0;
+  align-items: center;
+  color: var(--colorTextoTituloOpcionNueva);
+  font-size: var(--letra16);
+}
+
+@media screen and (min-width: 768px) {
+
+  .id-entidad,
+  .id-opcion-nivel-01,
+  .id-opcion-nivel-02,
+  .id-opcion-nivel-03 {
+    font-size: var(--letra16);
+  }
+}
+
+.ver-mas-opcion-entidad,
+.ver-mas-opcion-nivel-01,
+.ver-mas-opcion-nivel-02,
+.ver-mas-opcion-nivel-03 {
+  height: 36px;
+  width: 36px;
+  border: 1px solid var(--colorBordeBotonVerMas);
+  border-radius: var(--borderRadiusBotonVerMasNormal);
+  background-color: var(--colorBackgroundBotonVerMas);
+  align-self: flex-end;
+  margin: 0 20px 20px 0;
+  transition: background-color 0.4s;
+}
+
+@media screen and (min-width: 768px) {
+
+  .ver-mas-opcion-entidad,
+  .ver-mas-opcion-nivel-01,
+  .ver-mas-opcion-nivel-02,
+  .ver-mas-opcion-nivel-03 {
+    width: 117px;
+  }
+}
+
+.ver-mas-opcion-entidad img,
+.ver-mas-opcion-nivel-01 img,
+.ver-mas-opcion-nivel-02 img,
+.ver-mas-opcion-nivel-03 img {
+  width: 10px;
+  height: 10px;
+}
+
+
+.contenedor-ver-mas-opcion-entidad,
+.contenedor-ver-mas-opcion-nivel-01,
+.contenedor-ver-mas-opcion-nivel-02,
+.contenedor-ver-mas-opcion-nivel-03 {
+  display: flex;
+  height: 36px;
+  width: 100%; /*can be in percentage also.*/
+  line-height: 30px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.texto-ver-mas-opcion-entidad,
+.texto-ver-mas-opcion-nivel-01,
+.texto-ver-mas-opcion-nivel-02,
+.texto-ver-mas-opcion-nivel-03 {
+  display: none;
+  color: var(--colorTextoBotonVerMas);
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  margin-left: 5px;
+}
+
+
+@media screen and (min-width: 768px) {
+
+  .texto-ver-mas-opcion-entidad,
+  .texto-ver-mas-opcion-nivel-01,
+  .texto-ver-mas-opcion-nivel-02,
+  .texto-ver-mas-opcion-nivel-03 {
+    display: inline-block;
+  }
+}
+
+#texto-ver-mas-opcion-entidad,
+#texto-ver-mas-opcion-nivel-01,
+#texto-ver-mas-opcion-nivel-02,
+#texto-ver-mas-opcion-nivel-03 {
+  margin: 0;
+  padding: 0;
+}
+
+.descripcion-documento {
+  width: 750px;
+  margin-top: -38px;
+  font-size: 16px;
+  color: var(--colorTextoDescripcionOpcionSeleccionada);
+  /* font-family: Source Sans Pro; */
+}
+
+.descripcion-documento p {
+  margin: 22px 0 22px 24px;
+}
